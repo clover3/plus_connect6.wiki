@@ -21,4 +21,8 @@ https://bitbucket.org/BadRobot/connect6/src/360129b02273eef85994640a613b24617b75
 |  2015 | Alpha-Beta-TSS in Connect6   |  TSS 기반 향상 |   |  0??   |
 
 
+## 내 정리
 
+* 각 논문의 핵심은 대부분 'search space 를 어떻게 줄이느냐'
+* 근데 depth-n 까지 내려갔을때 Win Node나 Lose Node 가 아니면 어떻게 score 를 부여하는지 명확하지 않음.
+  * 2010논문엔 비슷한 내용이 있긴 한데 다른 논문에서 어떻게 구현했는지 궁금함. 
