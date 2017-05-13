@@ -17,4 +17,6 @@ https://bitbucket.org/BadRobot/connect6/src/360129b02273eef85994640a613b24617b75
 | 2005  | A new family of k-in-a-row games  | 육목 처음 소개, 기술적 기반도 소개  |   |   |
 | 2011  | Two-Stage Monte Carlo Tree Search for Connect6  |   |   |   |
 |  2015 | Alpha-Beta-TSS in Connect6   |   |   |   |
+| 1995 | Go-Moku and Threat-Space Search | 위 논문의 Base |
+
 
